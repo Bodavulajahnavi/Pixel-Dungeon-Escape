@@ -1,0 +1,6 @@
+{
+  "name": "Pixel Dungeon Escape",
+  "description": "A premium-quality retro 2D pixel-art top-down dungeon adventure game with procedural levels, combat, puzzles, upgrades, saves, and immersive sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
